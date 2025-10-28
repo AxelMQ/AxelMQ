@@ -37,45 +37,33 @@
   <img src="https://github-profile-trophy.vercel.app/?username=AxelMQ&theme=dark&no-frame=true&row=1&column=7" />
 </div>
 
-## 🌟 Proyectos Destacados
-
-<table>
-<tr>
-<td width="50%">
-
-### 📱 Apps Flutter
-- **[CalculadoraCaloriasFlutter](https://github.com/AxelMQ/CalculadoraCaloriasFlutter)** - App para calcular calorías diarias
-- **[cobroSmart_flutter](https://github.com/AxelMQ/cobroSmart_flutter)** - Sistema de cobro inteligente
-- **[autismo_app](https://github.com/AxelMQ/autismo_app)** - Aplicación de apoyo
-- **[tienda_app](https://github.com/AxelMQ/tienda_app)** - Aplicación de tienda móvil
-
-</td>
-<td width="50%">
-
-### 🌐 APIs y Backend
-- **[proy-sw1-api](https://github.com/AxelMQ/proy-sw1-api)** - API principal (PHP)
-- **[rest_cinema](https://github.com/AxelMQ/rest_cinema)** - API para cine (Python)
-- **[backend-votacion](https://github.com/AxelMQ/backend-votacion)** - Sistema de votación (JavaScript)
-
-### 🤖 Proyectos de IA
-- **[app_deepSeek](https://github.com/AxelMQ/app_deepSeek)** - Integración con DeepSeek AI
-- **[clasif_billete](https://github.com/AxelMQ/clasif_billete)** - ML para reconocimiento
-- **[clasificador_cubiertos](https://github.com/AxelMQ/clasificador_cubiertos)** - Clasificación de objetos
-
-</td>
-</tr>
-</table>
-
-## 📈 Actividad
+## 🌟 Mis Repositorios
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AxelMQ&theme=redical&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AxelMQ&repo=CalculadoraCaloriasFlutter&theme=dark&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AxelMQ&repo=app_deepSeek&theme=dark&hide_border=true" />
 </div>
 
-## 🏆 Logros
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AxelMQ&repo=proy-sw1-api&theme=dark&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AxelMQ&repo=rest_cinema&theme=dark&hide_border=true" />
+</div>
+
+## 📈 Actividad y Contribuciones
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=AxelMQ&theme=dark&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AxelMQ&theme=redical&hide_border=true&custom_title=Mi%20Actividad%20en%20GitHub" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=AxelMQ&theme=dark&hide_border=true&layout=compact" />
+</div>
+
+## 🎯 Estadísticas Detalladas
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AxelMQ&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true&custom_title=Estadísticas%20Generales" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AxelMQ&layout=compact&theme=dark&hide_border=true&custom_title=Lenguajes%20Más%20Usados" />
 </div>
 
 ## 📫 Contacto
@@ -84,8 +72,11 @@
   <a href="https://github.com/AxelMQ">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="mailto:tu-email@ejemplo.com">
+  <a href="mailto:axelmq.dev@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://wa.me/59171355794">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
 </div>
 
