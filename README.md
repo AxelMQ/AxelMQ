@@ -1,20 +1,21 @@
 # ¡Hola! 👋 Soy AxelMQ
 
 <div align="center">
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="300"/>
+  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="250"/>
   <br>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D4FF&center=true&vCenter=true&width=435&lines=Desarrollador+Full+Stack;Especialista+en+Flutter;Entusiasta+de+la+IA" alt="Typing SVG" />
+  <h3>Desarrollador Full Stack | Especialista en Flutter | Entusiasta de la IA</h3>
 </div>
 
 ## 🚀 Sobre mí
-- 💻 Desarrollador Full Stack
-- 📱 Me enfoco en Flutter y aplicaciones móviles
-- 🌐 También trabajo con APIs y backend
-- 🤖 Interesado en proyectos de IA
-- 🌱 Siempre aprendiendo nuevas tecnologías
+- 💻 **Desarrollador Full Stack** con experiencia en múltiples tecnologías
+- 📱 **Especialista en Flutter** - 15+ aplicaciones móviles desarrolladas
+- 🌐 **Backend Developer** - APIs en PHP, Python, JavaScript
+- 🤖 **Entusiasta de la IA** - Proyectos con Machine Learning
+- 🌱 **Siempre aprendiendo** nuevas tecnologías y frameworks
 
-## 🛠️ Tecnologías que uso
+## 🛠️ Stack Tecnológico
 
+### Lenguajes Principales
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -22,48 +23,77 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-## 📊 Mis estadísticas
+### Frameworks y Herramientas
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AxelMQ&show_icons=true&theme=dark&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AxelMQ&show_icons=true&theme=dark&hide_border=true&count_private=true" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AxelMQ&layout=compact&theme=dark&hide_border=true" />
 </div>
 
+## 🎯 Tipos de Proyectos
+
+### 📱 **Aplicaciones Flutter** (15+ proyectos)
+- **Calculadora de Calorías** - App para calcular calorías diarias
+- **Cobro Smart** - Sistema de cobro inteligente  
+- **App de Autismo** - Aplicación de apoyo
+- **Tienda App** - E-commerce móvil
+- **Horario Flutter** - Gestor de horarios
+- **Recarga Telefónica** - Sistema de recarga
+
+### 🌐 **APIs y Backend** (10+ proyectos)
+- **Proyecto SW1 API** - API principal (PHP)
+- **REST Cinema** - API para cine (Python)
+- **Backend Votación** - Sistema de votación (JavaScript)
+- **SOAP Cinema** - Servicio SOAP (Python)
+
+### 🤖 **Inteligencia Artificial** (4+ proyectos)
+- **App DeepSeek** - Integración con DeepSeek AI
+- **Clasificador de Billetes** - ML para reconocimiento
+- **Clasificador de Cubiertos** - Clasificación de objetos
+- **Modelo Celsius a Fahrenheit** - Red neuronal
+
+### 🎨 **Frontend Web** (8+ proyectos)
+- **Votación React** - Sistema de votación (TypeScript)
+- **Generador Frontend** - Herramienta de generación (TypeScript)
+- **React Service REST** - Servicio REST (JavaScript)
+
+## 📈 Actividad Reciente
+
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AxelMQ&theme=dark&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AxelMQ&theme=dark&hide_border=true" />
 </div>
 
+## 🏆 Logros y Métricas
+
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AxelMQ&theme=dark&no-frame=true&row=1&column=7" />
+  
+| Métrica | Valor |
+|---------|-------|
+| 📱 **Apps Flutter** | 15+ |
+| 🌐 **APIs Desarrolladas** | 10+ |
+| 🤖 **Proyectos de IA** | 4+ |
+| 🎨 **Apps Web** | 8+ |
+| 📊 **Repositorios Totales** | 40+ |
+| 🔥 **Commits Recientes** | 292 en el último año |
+
 </div>
 
-## 🌟 Mis Repositorios
+## 🎯 Especialidades
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AxelMQ&repo=CalculadoraCaloriasFlutter&theme=dark&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AxelMQ&repo=app_deepSeek&theme=dark&hide_border=true" />
-</div>
+  
+**Flutter & Dart** - Desarrollo móvil multiplataforma
+**Python** - Machine Learning y APIs
+**PHP** - Backend y APIs REST
+**JavaScript/TypeScript** - Frontend y Full Stack
+**React** - Aplicaciones web modernas
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AxelMQ&repo=proy-sw1-api&theme=dark&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AxelMQ&repo=rest_cinema&theme=dark&hide_border=true" />
-</div>
-
-## 📈 Actividad y Contribuciones
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AxelMQ&theme=redical&hide_border=true&custom_title=Mi%20Actividad%20en%20GitHub" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=AxelMQ&theme=dark&hide_border=true&layout=compact" />
-</div>
-
-## 🎯 Estadísticas Detalladas
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AxelMQ&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true&custom_title=Estadísticas%20Generales" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AxelMQ&layout=compact&theme=dark&hide_border=true&custom_title=Lenguajes%20Más%20Usados" />
 </div>
 
 ## 📫 Contacto
