@@ -50,8 +50,7 @@
 ## Estadísticas de GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AxelMQ&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estadísticas de GitHub de AxelMQ" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AxelMQ&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados por AxelMQ" />
+  <img src="./github-metrics.svg" alt="Estadísticas de GitHub de AxelMQ" />
 </div>
 
 ---

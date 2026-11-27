@@ -1,0 +1,30 @@
+name: Actualizar Métricas de GitHub
+
+on:
+  schedule:
+    - cron: "0 4 * * *" # Se ejecuta todos los días a medianoche (UTC-4)
+  workflow_dispatch: # Permite ejecutarlo manualmente desde la pestaña Actions
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generar métricas (públicos, privados y colaboraciones)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          committer_branch: master
+          base: header, activity, community, repositories
+          repositories_affiliations: owner, collaborator, organization_member
+          config_timezone: America/La_Paz
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 8
+          plugin_languages_details: percentage
+          plugin_isocalendar: yes
+          config_twemoji: yes
